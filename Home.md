@@ -10,5 +10,10 @@ If you have been successful in updating a device that's not on the list, it plea
 |Sonoff S20 | v1.5.5 (v1.5.2 did *not* work) | simonszu |
 |Sonoff TH | v2.0.4 (v2.0.1 requires running with `sudo` and `--legacy` option) | sillyfrog |
 |Sonoff Touch | v1.6.2 | krokce |
+|Sonoff 4CH | v2.0.1 | krokce |
 
 If you didn't connect using the EWeLink app (which you don't need to do most of the time), the version will be shown as `romVersion` in amongst the output printed to screen after a successful run.
+
+# Getting the ITEAD-###### SSID
+
+On various devices it appears that a 2nd 7 second button press is required sometimes to put the Sonoff into Configuration mode so it will broadcast the ITEAD-###### SSID. If after pressing the button for 7 seconds you have a pattern such as blink-blink-blink-**pause**-blink-blink-blink-**pause**, press the button again for another 7 seconds until you have a steady blink-blink-blink...
