@@ -11,6 +11,7 @@ If you have been successful in updating a device that's not on the list, it plea
 |Sonoff TH | v2.0.4 (v2.0.1 requires running with `sudo` and `--legacy` option) | sillyfrog |
 |Sonoff Touch | v1.6.2 | krokce |
 |Sonoff 4CH | v2.0.1 | krokce |
+|Sonoff B1| v2.0.2 requires DNS spoofing and `--legacy` with `--no-prov`, see [#20](https://github.com/mirko/SonOTA/issues/20) |  rajil  |
 
 If you didn't connect using the EWeLink app (which you don't need to do most of the time), the version will be shown as `romVersion` in amongst the output printed to screen after a successful run.
 
