@@ -10,7 +10,7 @@ If you have been successful in updating a device that's not on the list, it plea
 |Sonoff S20 | v1.5.5 (v1.5.2 did *not* work) | simonszu |
 |Sonoff TH | v2.0.4 (v2.0.1 requires running with `sudo` and `--legacy` option) | sillyfrog |
 |Sonoff Touch | v1.6.2 | krokce |
-|Sonoff 4CH | v2.0.1 | krokce |
+|Sonoff 4CH / 4CH Pro | v2.0.1 | krokce, iMarkus |
 |Sonoff B1 & BN-SZ01 | v2.0.2 requires DNS spoofing and `--legacy` with `--no-prov`, see [#20](https://github.com/mirko/SonOTA/issues/20) |  rajil  |
 |Sonoff POW | v2.0.4 | echox |
 
