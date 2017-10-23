@@ -13,6 +13,7 @@ If you have been successful in updating a device that's not on the list, it plea
 |Sonoff 4CH / 4CH Pro | v2.0.1 | krokce, iMarkus |
 |Sonoff B1 & BN-SZ01 | v2.0.2 requires DNS spoofing and `--legacy` with `--no-prov`, see [#20](https://github.com/mirko/SonOTA/issues/20) |  rajil  |
 |Sonoff POW | v2.0.4 | echox |
+|Sonoff 1 Channel Inching | v1.6.1 |  boraygowda |
 
 If you didn't connect using the EWeLink app (which you don't need to do most of the time), the version will be shown as `romVersion` in amongst the output printed to screen after a successful run.
 
