@@ -14,6 +14,7 @@ If you have been successful in updating a device that's not on the list, it plea
 |Sonoff B1 & BN-SZ01 | v2.0.2 requires DNS spoofing and `--legacy` with `--no-prov`, see [#20](https://github.com/mirko/SonOTA/issues/20) |  rajil  |
 |Sonoff POW | v2.0.4 (v2.0.2 requires --legacy & --slowstream) | echox,  Xeroxxx |
 |Sonoff 1 Channel Inching | v1.6.1 |  boraygowda |
+|Sonoff Slanpher | v1.6.2 DNS spoof (dnsmasq MAC OSX) and --legacy --no-prov --serving-host 192.168.X.X |  kconfesor |
 
 If you didn't connect using the EWeLink app (which you don't need to do most of the time), the version will be shown as `romVersion` in amongst the output printed to screen after a successful run.
 
