@@ -22,3 +22,31 @@ If you didn't connect using the EWeLink app (which you don't need to do most of 
 # Getting the ITEAD-###### SSID
 
 On various devices it appears that a 2nd 7 second button press is required sometimes to put the Sonoff into Configuration mode so it will broadcast the ITEAD-###### SSID. If after pressing the button for 7 seconds you have a pattern such as blink-blink-blink-**pause**-blink-blink-blink-**pause**, press the button again for another 7 seconds until you have a steady blink-blink-blink...
+
+# Possible Parameters
+
+usage: sonota.exe [-h] [--serving-host SERVING_HOST] [--no-prov]
+                  [--wifi-ssid WIFI_SSID] [--wifi-password WIFI_PASSWORD]
+                  [--no-check-ip] [--legacy] [-s]
+
+optional arguments:
+  -h, --help            show this help message and exit
+  --serving-host SERVING_HOST
+                        The host's ip address which will handle the
+                        HTTP(S)/WebSocket requests initiated by the device.
+                        Normally the ip address of the WiFi interface of the
+                        machine this script is running on.
+  --no-prov             Do not provision the device with WiFi credentials.
+                        Only use if your device is already configured (Not
+                        recommended, but useful if doing DNS spoofing).
+  --wifi-ssid WIFI_SSID
+                        The ESSID of the WiFi network the device should
+                        eventually connect to.
+  --wifi-password WIFI_PASSWORD
+                        The password of the WiFi (WPA/WPA2) network the device
+                        should eventually connect to.
+  --no-check-ip         Do not check for correct network settings applied on
+                        your interface(s).
+  --legacy              Enable legacy mode for devices with older firmware
+                        (requires root permission)
+  -s, --slowstream      Serve files slowly, use if getting 404 errors
