@@ -17,6 +17,7 @@ If you have been successful in updating a device that's not on the list, it plea
 |Sonoff 1 Channel Inching | v1.6.1 |  boraygowda |
 |Sonoff Slampher | v1.6.2 DNS spoof (dnsmasq MAC OSX)+ Pair with eWelink app and --legacy --no-prov --serving-host 192.168.X.X |  kconfesor |
 |Sonoff SC | v2.0.1 using --legacy --slowstream | issacg |
+|Sonoff RF | unknown (after unboxing)  | 10der  | no issues at all
 
 If you didn't connect using the EWeLink app (which you don't need to do most of the time), the version will be shown as `romVersion` in amongst the output printed to screen after a successful run.
 
