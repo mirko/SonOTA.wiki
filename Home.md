@@ -14,7 +14,7 @@ If you have been successful in updating a device that's not on the list, it plea
 |Sonoff 4CH / 4CH Pro | v2.0.1 (v2.0.0 did *not* work) | krokce, iMarkus (wiktorschmidt) |
 |Sonoff B1 & BN-SZ01 | v2.0.2 requires DNS spoofing and `--legacy` with `--no-prov`, see [#20](https://github.com/mirko/SonOTA/issues/20) |  rajil  |
 |Sonoff POW | v2.0.4 (v2.0.2 requires --legacy & --slowstream) | echox,  Xeroxxx |
-|Sonoff 1 Channel Inching | v1.6.1 |  boraygowda |
+|Sonoff 1 Channel Inching | v1.6.2 |  badigit |
 |Sonoff Slampher | v1.6.2 DNS spoof (dnsmasq MAC OSX)+ Pair with eWelink app and --legacy --no-prov --serving-host 192.168.X.X |  kconfesor |
 |Sonoff SC | v2.0.1 using --legacy --slowstream | issacg |
 |Sonoff RF | 1.5.5  | 10der  | no issues at all
