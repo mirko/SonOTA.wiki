@@ -7,6 +7,7 @@ If you have been successful in updating a device that's not on the list, it plea
 |---------|-----------------------|---------------|
 |Sonoff Basic | v1.5.2, v1.5.5  (v1.6.x does *not* work [#58](https://github.com/mirko/SonOTA/issues/58))| sillyfrog |
 |Sonoff Dual | v1.1.0 | sillyfrog |
+|Sonoff Dual | v1.5.5 | mattlward
 |Sonoff Dual R2 | v2.0.1 | arendst |
 |Sonoff S20 | v1.5.5 (v1.5.2 did *not* work) | simonszu |
 |Sonoff TH / TH16 | v2.0.4 (v2.0.1 requires running with `sudo` and `--legacy` option) | sillyfrog |
