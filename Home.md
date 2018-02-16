@@ -7,14 +7,15 @@ If you have been successful in updating a device that's not on the list, it plea
 |---------|-----------------------|---------------|
 |Sonoff Basic | v1.5.2, v1.5.5  (v1.6.x does *not* work [#58](https://github.com/mirko/SonOTA/issues/58))| sillyfrog |
 |Sonoff Dual | v1.1.0 | sillyfrog |
-|Sonoff Dual | v1.5.5 | mattlward
+|Sonoff Dual | v1.5.5 | mattlward, vikingFr
 |Sonoff Dual R2 | v2.0.1 | arendst |
 |Sonoff S20 | v1.5.5 (v1.5.2 mixed results) (NOTE: Before you try to flash check out [#66](https://github.com/mirko/SonOTA/issues/66))| simonszu, sillyfrog, Herschdorfer |
 |Sonoff TH / TH16 | v2.0.4 (v2.0.1 requires running with `sudo` and `--legacy` option) | sillyfrog |
+|Sonoff TH / TH16 | haven't check | Vikingfr |
 |Sonoff Touch | v1.6.2 | krokce |
 |Sonoff 4CH / 4CH Pro | v2.0.1 (v2.0.0 did *not* work) | krokce, iMarkus (wiktorschmidt) |
 |Sonoff B1 & BN-SZ01 | v2.0.2 requires DNS spoofing and `--legacy` with `--no-prov`, see [#20](https://github.com/mirko/SonOTA/issues/20) |  rajil  |
-|Sonoff POW | v2.0.4 (v2.0.2 requires `--legacy` & `--slowstream`) | echox,  Xeroxxx |
+|Sonoff POW | v2.0.4 (v2.0.2 requires `--legacy` & `--slowstream`) | echox,  Xeroxxx, Vikingfr |
 |Sonoff 1 Channel Inching | v1.6.2 |  badigit |
 |Sonoff Slampher | v1.6.2 DNS spoof (dnsmasq MAC OSX)+ Pair with eWelink app and `--legacy` `--no-prov` `--serving-host 192.168.X.X` |  kconfesor |
 |Sonoff SC | v2.0.1 using `--legacy` `--slowstream` | issacg |
