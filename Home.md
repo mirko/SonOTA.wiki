@@ -10,8 +10,7 @@ If you have been successful in updating a device that's not on the list, it plea
 |Sonoff Dual | v1.5.5 | mattlward, vikingFr
 |Sonoff Dual R2 | v2.0.1 | arendst |
 |Sonoff S20 | v1.5.5 (v1.5.2 mixed results) (NOTE: Before you try to flash check out [#66](https://github.com/mirko/SonOTA/issues/66))| simonszu, sillyfrog, Herschdorfer |
-|Sonoff TH / TH16 | v2.0.4 (v2.0.1 requires running with `sudo` and `--legacy` option) | sillyfrog |
-|Sonoff TH / TH16 | haven't check | Vikingfr |
+|Sonoff TH / TH16 | v2.0.4 (v2.0.1 requires running with `sudo` and `--legacy` option) | sillyfrog, Vikingfr(2.0.4) |
 |Sonoff Touch | v1.6.2 | krokce |
 |Sonoff 4CH / 4CH Pro | v2.0.1 (v2.0.0 did *not* work) | krokce, iMarkus (wiktorschmidt) |
 |Sonoff B1 & BN-SZ01 | v2.0.2 requires DNS spoofing and `--legacy` with `--no-prov`, see [#20](https://github.com/mirko/SonOTA/issues/20) |  rajil  |
