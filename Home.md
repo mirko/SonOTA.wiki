@@ -16,7 +16,7 @@ If you have been successful in updating a device that's not on the list, it plea
 |Sonoff B1 & BN-SZ01 | v2.0.2 requires DNS spoofing and `--legacy` with `--no-prov`, see [#20](https://github.com/mirko/SonOTA/issues/20) |  rajil  |
 |Sonoff POW | v2.0.4 (v2.0.2 requires `--legacy` & `--slowstream`) | echox,  Xeroxxx, Vikingfr |
 |Sonoff 1 Channel Inching | v1.6.2 |  badigit |
-|Sonoff Slampher | v1.6.2 DNS spoof (dnsmasq MAC OSX)+ Pair with eWelink app and `--legacy` `--no-prov` `--serving-host 192.168.X.X` |  kconfesor |
+|Sonoff Slampher | v1.6.2 DNS spoof (dnsmasq MAC OSX)+ Pair with eWelink app and `--legacy` `--no-prov` `--serving-host 192.168.X.X` |  kconfesor, flavio20002 (v1.6.2 with default options) |
 |Sonoff SC | v2.0.1 using `--legacy` `--slowstream` | issacg |
 |Sonoff RF | 1.5.5  | 10der  | no issues at all
 |Sonoff T1 2Channel | 2.0.1 | issacg: no issues at all, kcsj17: no issues except it took a while (20mins at least) for the FinalStage SSID to appear, flochocinco: OK but without option ("-s" doesn't work). no lines when finished
