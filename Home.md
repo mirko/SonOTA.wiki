@@ -25,7 +25,7 @@ If you have been successful in updating a device that's not on the list, it plea
 |Sonoff SV | 1.5.5 | dagmenico |
 |AOGETYO IP55 | 1.6.2 | MasterPu / Outdoor Socket with ESP8285 Itead board (need 2x 7second press for AP)
 |Eruiklink Generic Sonoff_eWelink T1 | 2.0.1 - Flash with --legacy | Pabloalcantara - Worked on 1, 2 and 3 gangs)
-|Sonoff 4CH Pro R2 | 2.0.1 | Mark5 |
+|Sonoff 4CH Pro R2 | 2.0.1 | Mark5 (some models appear to use a different type of flash, and don't work) |
 
 If you didn't connect using the EWeLink app (which you don't need to do most of the time), the version will be shown as `romVersion` in amongst the output printed to screen after a successful run.
 
