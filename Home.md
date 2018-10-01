@@ -11,9 +11,6 @@ If you have been successful in updating a device that's not on the list, it plea
 |Sonoff Dual R2 | v2.0.1 | arendst |
 |Sonoff S20 | v1.5.5 (v1.5.2 mixed results) (NOTE: Before you try to flash check out [#66](https://github.com/mirko/SonOTA/issues/66))| simonszu, sillyfrog, Herschdorfer |
 |Sonoff TH / TH16 | v2.0.4 (v2.0.1 requires running with `sudo` and `--legacy` option) | sillyfrog, Vikingfr(2.0.4), EliasKotlyar|
-|Sonoff T1 2CH EU | v2.0.1 requires `--legacy` | copyrights |
-|Sonoff Touch | v1.6.2 | krokce & daill (ootb) |
-|Sonoff Touch Dual UK | v2.0.1 | tompipe |
 |Sonoff 4CH / 4CH Pro | v2.0.1 (v2.0.0 did *not* work) | krokce, iMarkus (wiktorschmidt) |
 |Sonoff B1 & BN-SZ01 | v2.0.2 requires DNS spoofing and `--legacy` with `--no-prov`, see [#20](https://github.com/mirko/SonOTA/issues/20) |  rajil  |
 |Sonoff POW | v2.0.4 (v2.0.2 requires `--legacy` & `--slowstream`) | echox,  Xeroxxx, Vikingfr |
@@ -22,11 +19,17 @@ If you have been successful in updating a device that's not on the list, it plea
 |Sonoff Slampher | v1.6.2 DNS spoof (dnsmasq MAC OSX)+ Pair with eWelink app and `--legacy` `--no-prov` `--serving-host 192.168.X.X`|  kconfesor, flavio20002 (v1.6.2 with default options) , EliasKotlyar |
 |Sonoff SC | v2.0.1 using `--legacy` `--slowstream` | issacg |
 |Sonoff RF | 1.5.5  | 10der  | no issues at all
-|Sonoff T1 2Channel | 2.0.1 | issacg: no issues at all, kcsj17: no issues except it took a while (20mins at least) for the FinalStage SSID to appear, flochocinco: OK but without option ("-s" doesn't work). no lines when finished
 |Sonoff SV | 1.5.5 | dagmenico |
 |AOGETYO IP55 | 1.6.2 | MasterPu / Outdoor Socket with ESP8285 Itead board (need 2x 7second press for AP)
 |Eruiklink Generic Sonoff_eWelink T1 | 2.0.1 - Flash with --legacy | Pabloalcantara - Worked on 1, 2 and 3 gangs)
 |Sonoff 4CH Pro R2 | 2.0.1 | Mark5 (some models appear to use a different type of flash, and don't work) |
+|Sonoff Touch | v1.6.2 | krokce & daill (ootb) |
+|Sonoff Touch Dual UK | v2.0.1 | tompipe |
+|Sonoff T1 2CH EU | v2.0.1 requires `--legacy` | copyrights |
+|Sonoff T1 1CH US | v2.0.1 using sonota.exe | bubi: working |
+|Sonoff T1 2CH US | v2.0.1 using sonota.exe | bubi: working |
+|Sonoff T1 3CH OS | v2.0.1 using sonota.exe | bubi: working |
+|Sonoff T1 2CH | 2.0.1 | issacg: no issues at all, kcsj17: no issues except it took a while (20mins at least) for the FinalStage SSID to appear, flochocinco: OK but without option ("-s" doesn't work). no lines when finished
 |Sonoff T1 2CH US | v2.6.0 | doesn't work |
 
 If you didn't connect using the EWeLink app (which you don't need to do most of the time), the version will be shown as `romVersion` in amongst the output printed to screen after a successful run.
