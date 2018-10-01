@@ -28,7 +28,7 @@ If you have been successful in updating a device that's not on the list, it plea
 |Sonoff T1 2CH EU | v2.0.1 requires `--legacy` | copyrights |
 |Sonoff T1 1CH US | v2.0.1 using sonota.exe | bubi: working |
 |Sonoff T1 2CH US | v2.0.1 using sonota.exe | bubi: working |
-|Sonoff T1 3CH OS | v2.0.1 using sonota.exe | bubi: working |
+|Sonoff T1 3CH US | v2.0.1 using sonota.exe | bubi: working |
 |Sonoff T1 2CH | 2.0.1 | issacg: no issues at all, kcsj17: no issues except it took a while (20mins at least) for the FinalStage SSID to appear, flochocinco: OK but without option ("-s" doesn't work). no lines when finished
 |Sonoff T1 2CH US | v2.6.0 | doesn't work |
 
