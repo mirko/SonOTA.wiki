@@ -25,7 +25,7 @@ If you have been successful in updating a device that's not on the list, it plea
 |Sonoff 4CH Pro R2 | 2.0.1 | Mark5 (some models appear to use a different type of flash, and don't work) |
 |Sonoff Touch | v1.6.2 | krokce & daill (ootb) |
 |Sonoff Touch Dual UK | v2.0.1 | tompipe: yes, bubi: Sonoff Touch dual does not exists. Also, the 2018-10-01 version of Sonoff Touch is 1.8.1  |
-|Sonoff Touch US | 1.8.1 | doesn't work |
+|Sonoff Touch US | 1.8.1 | bubi: doesn't work |
 |Sonoff T1 2CH EU | v2.0.1 requires `--legacy` | copyrights |
 |Sonoff T1 1CH US | v2.0.1 using sonota.exe | bubi: working |
 |Sonoff T1 2CH US | v2.0.1 using sonota.exe | bubi: working |
