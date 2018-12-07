@@ -34,6 +34,7 @@ If you have been successful in updating a device that's not on the list, it plea
 |Sonoff T1 2CH | 2.0.1 | issacg: no issues at all, kcsj17: no issues except it took a while (20mins at least) for the FinalStage SSID to appear, flochocinco: OK but without option ("-s" doesn't work). no lines when finished
 |Sonoff T1 2CH US | v2.6.0 | doesn't work |
 |Sonoff RF Bridge 433 | v1.0 Does **not** work |  |
+|lx-wifi-03O| | working!!|
 
 If you didn't connect using the EWeLink app (which you don't need to do most of the time), the version will be shown as `romVersion` in amongst the output printed to screen after a successful run.
 
