@@ -36,7 +36,7 @@ If you have been successful in updating a device that's not on the list, it plea
 |Sonoff RF Bridge 433 | v1.0 Does **not** work |  |
 |lx-wifi-03O| | Taniel: It never has been connected to ewelink server. Now it's working with others apps!! thanks|
 |PS-16-DZ | | Sold on Amazon as Wsiiroon WiFi Dimmer Switch a/o 2018-12-10.  Works! |
-|Sonoff iFan02 | 2.0.1 | Works! |
+|Sonoff iFan02 | 2.0.1 | Works! had to flash it to 6.0 afterward as it was only on 5.9 which doesn't support this module |
 
 If you didn't connect using the EWeLink app (which you don't need to do most of the time), the version will be shown as `romVersion` in amongst the output printed to screen after a successful run.
 
