@@ -33,7 +33,7 @@ If you have been successful in updating a device that's not on the list, it plea
 |Sonoff T1 3CH UK - Second Generation (PSF-B04-GL) | v2.0.0 using sonota.exe | SoundGuy: Success! |
 |Sonoff T1 2CH | 2.0.1 | issacg: no issues at all, kcsj17: no issues except it took a while (20mins at least) for the FinalStage SSID to appear, flochocinco: OK but without option ("-s" doesn't work). no lines when finished
 |Sonoff T1 2CH US | v2.6.0 | doesn't work |
-|Sonoff RF Bridge 433 | v1.0 Does **not** work |  |
+|Sonoff RF Bridge 433 | v1.0 and v2.7.0 Does **not** work |  |
 |lx-wifi-03O| | Taniel: It never has been connected to ewelink server. Now it's working with others apps!! thanks|
 |PS-16-DZ | | Sold on Amazon as Wsiiroon WiFi Dimmer Switch a/o 2018-12-10.  Works! |
 |Sonoff iFan02 | 2.0.1 | Works! had to flash it to 6.0 afterward as it was only on 5.9 which doesn't support this module |
