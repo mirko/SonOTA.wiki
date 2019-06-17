@@ -34,10 +34,10 @@ If you have been successful in updating a device that's not on the list, it plea
 |Sonoff T1 2CH | 2.0.1 | issacg: no issues at all, kcsj17: no issues except it took a while (20mins at least) for the FinalStage SSID to appear, flochocinco: OK but without option ("-s" doesn't work). no lines when finished
 |Sonoff T1 2CH US | v2.6.0 | doesn't work |
 |Sonoff RF Bridge 433 | v1.0 Does **not** work |  |
-|Sonoff RF Bridge 433 |v2.7.0 Does **not** work (2019-Feb-24th) |  |
+|Sonoff RF Bridge 433 |v2.7.0 Does **not** work (24-02-2019) |  |
 |lx-wifi-03O| | Taniel: It never has been connected to ewelink server. Now it's working with others apps!! thanks|
 |PS-16-DZ | | Sold on Amazon as Wsiiroon WiFi Dimmer Switch a/o 10-12-2018 - Works! |
-|Sonoff iFan02 | 2.6.0 | Doesn't work (17-06-2019 |
+|Sonoff iFan02 | 2.6.0 | Doesn't work (17-06-2019) |
 |Sonoff S26 | 2.6.0 | Doesn't work (28-12-2018) |
 
 If you didn't connect using the EWeLink app (which you don't need to do most of the time), the version will be shown as `romVersion` in amongst the output printed to screen after a successful run.
