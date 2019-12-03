@@ -9,7 +9,7 @@ If you have been successful in updating a device that's not on the list, it plea
 |Sonoff Basic2 | 2.6.1, 3.0.1, 3.3.0 are not working|JacSjoerd, Selfish|
 |Sonoff Dual | v1.1.0 | sillyfrog |
 |Sonoff Dual | v1.5.5 | mattlward, vikingFr
-|Sonoff Dual R2 | v2.0.1 (2.7.1 doesn't work->Not reach FinalStage) | arendst |
+|Sonoff Dual R2 | v2.0.1 (2.7.1 didn't work->Not reach FinalStage) | arendst |
 |Sonoff S20 | v1.5.5 (v1.5.2 mixed results) (NOTE: Before you try to flash check out [#66](https://github.com/mirko/SonOTA/issues/66))| simonszu, sillyfrog, Herschdorfer |
 |Sonoff TH / TH16 | v2.0.4 (v2.0.1 requires running with `sudo` and `--legacy` option) | sillyfrog, Vikingfr(2.0.4), EliasKotlyar|
 |Sonoff 4CH / 4CH Pro | v2.0.1 (v2.0.0 did *not* work) | krokce, iMarkus (wiktorschmidt) |
