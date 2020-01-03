@@ -27,6 +27,8 @@ If you have been successful in updating a device that's not on the list, it plea
 |Sonoff Touch | v1.6.2 | krokce & daill (ootb) |
 |Sonoff Touch Dual UK | v2.0.1 | tompipe: yes, bubi: Sonoff Touch dual does not exists. Also, the 2018-10-01 version of Sonoff Touch is 1.8.1  |
 |Sonoff Touch US | 1.8.1 | bubi: doesn't work |
+|Sonoff T0 2CH EU | v3.0.0 does **not** work | bokub |
+|Sonoff T1 2CH EU | v2.0.1 | copyrights |
 |Sonoff T1 2CH EU | v2.0.1 | copyrights |
 |Sonoff T1 1CH US | v2.0.1 using sonota.exe | bubi: working |
 |Sonoff T1 2CH US | v2.0.1 using sonota.exe | bubi: working |
