@@ -42,7 +42,7 @@ If you have been successful in updating a device that's not on the list, it plea
 |PS-16-DZ | | Sold on Amazon as Wsiiroon WiFi Dimmer Switch a/o 10-12-2018 - Works! |
 |Sonoff iFan02 | 2.6.0 | Doesn't work (17-06-2019) |
 |Sonoff iFan02 | 2.0.1 | Need to flash to latest tasmota to support ifan02 |
-|Sonoff S26 | 2.6.0 | Doesn't work (28-12-2018) |
+|Sonoff S26 | 2.6.0 and 2.9.0 | Doesn't work (28-12-2018) |
 
 If you didn't connect using the EWeLink app (which you don't need to do most of the time), the version will be shown as `romVersion` in amongst the output printed to screen after a successful run.
 
