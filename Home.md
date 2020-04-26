@@ -38,7 +38,7 @@ If you have been successful in updating a device that's not on the list, it plea
 |Sonoff T1 2CH US | v2.6.0 | doesn't work |
 |Sonoff RF Bridge 433 | v1.0 Does **not** work |  |
 |Sonoff RF Bridge 433 |v2.7.0 Does **not** work (24-02-2019) |  |
-|Sonoff RF Bridge 433 |v3.4.0 Does **not** work (2020-04-26) | stoatwblr: Sonota seems to start ok (connected to the itead network first, using --no-prov ), but the device times out, resets and reconnects to the ewelink-configured network after about 3 minutes. Sonota doesn't notice this | 
+|Sonoff RF Bridge 433 V2 |v3.4.0 Does **not** work (2020-04-26) | stoatwblr: Sonota seems to start ok (connected to the itead network first, using --no-prov ), but the device times out, resets and reconnects to the ewelink-configured network after about 3 minutes. Sonota doesn't notice this | 
 |lx-wifi-03O| | Taniel: It never has been connected to ewelink server. Now it's working with others apps!! thanks|
 |PS-16-DZ | | Sold on Amazon as Wsiiroon WiFi Dimmer Switch a/o 10-12-2018 - Works! |
 |Sonoff iFan02 | 2.6.0 | Doesn't work (17-06-2019) |
