@@ -6,7 +6,7 @@ If you have been successful in updating a device that's not on the list, it plea
 | Device | Working Sonoff Firmware Version | Reported By |
 |---------|-----------------------|---------------|
 |Sonoff Basic | :white_check_mark: v1.5.2, v1.5.5  (:x: v1.6.x does *not* work [#58](https://github.com/mirko/SonOTA/issues/58))| sillyfrog |
-|Sonoff Basic2 | :x: 2.6.1, 3.0.1, 3.3.0 are not working|JacSjoerd, Selfish|
+|Sonoff Basic2 | :x: 2.6.1, 2.9.0, 3.0.1, 3.3.0 are not working|JacSjoerd, Selfish, lucyyyyyyy|
 |Sonoff Dual | v1.1.0 | sillyfrog |
 |Sonoff Dual | v1.5.5 | mattlward, vikingFr
 |Sonoff Dual R2 | v2.0.1 (2.7.1 didn't work->Not reach FinalStage) | arendst |
